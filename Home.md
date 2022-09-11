@@ -12,6 +12,9 @@
 ***
 
 **## ## Functional requirements:**
+
+***
+
 1:Access to Bluetooth service in android.
 
 ***
